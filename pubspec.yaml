@@ -1,0 +1,23 @@
+name: chess_review
+description: مراجعة مباريات الشطرنج مثل chess.com بتحليل Stockfish
+publish_to: 'none'
+version: 1.7.1+13
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  multistockfish: ^0.7.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/pieces/
+    - assets/sounds/
